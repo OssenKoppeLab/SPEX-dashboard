@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+config.json
+user_read_pet_mni.nii
+user_read_spex_mask.nii
+build/
+dist/
+main.spec
+ADNI test scans/
+testing/
+Masks GM/
